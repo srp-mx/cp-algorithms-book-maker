@@ -1,0 +1,4 @@
+[submodule "cp-algorithms"]
+	path = cp-algorithms
+	url = https://github.com/cp-algorithms/cp-algorithms.git
+	branch = main
